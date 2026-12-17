@@ -9,14 +9,15 @@
 <p align="center"><a href="https://github.com/joker-vpn/kivin-releases/releases/latest">Другие сборки</a> · <a href="#start">Инструкция</a> · <a href="https://t.me/JokerVPN_help_bot">Поддержка</a></p>
 
 <details>
-<summary><strong>Как выглядит Kivin на Android и Windows</strong></summary>
+<summary><strong>Как выглядит Kivin на Android</strong></summary>
 
-<p align="center">
-  <a href="screens/android.png"><img src="screens/android.png" width="232" alt="Android — выбор приложений для VPN"></a>
-  <a href="screens/windows.png"><img src="screens/windows.png" width="546" alt="Windows — игровой режим и список игр"></a>
-</p>
-
-На Android в режиме «Только они» через VPN идут Chrome и Telegram. На Windows включён игровой режим, и игры подключаются напрямую.
+<table>
+<tr>
+<td align="center" width="33%"><a href="screens/android-home.png"><img src="screens/android-home.png" width="232" alt="Kivin на Android — главный экран"></a><br><sub>Главный экран: трафик, срок подписки и кнопка подключения</sub></td>
+<td align="center" width="33%"><a href="screens/android-apps.png"><img src="screens/android-apps.png" width="232" alt="Kivin на Android — выбор приложений"></a><br><sub>Выбор приложений: все, только отмеченные или все, кроме отмеченных</sub></td>
+<td align="center" width="33%"><a href="screens/android-games.png"><img src="screens/android-games.png" width="232" alt="Kivin на Android — игровой режим"></a><br><sub>Игровой режим: игры идут напрямую, мимо VPN</sub></td>
+</tr>
+</table>
 
 </details>
 
