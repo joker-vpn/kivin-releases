@@ -89,4 +89,3 @@ Kivin использует ядро [sing-box](https://github.com/SagerNet/sing-
 Флаги стран в версии для Windows — [Twemoji](https://github.com/jdecked/twemoji), лицензия [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 </details>
-
